@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <title>Cites Favorites (Firebase + Netlify)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Firebase SDK (v9 mòduls compat) -->
+  <script src="https://www.gstatic.com/firebasejs/9.6.11/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.11/firebase-firestore-compat.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Cites Favorites</h1>
+
+    <!-- Formulari per afegir cita -->
+    <form id="form-cita">
+      <input type="text" id="input-text" placeholder="Escriu una cita..." required>
+      <input type="text" id="input-autor" placeholder="Autor (opcional)">
+      <button type="submit">Afegir cita</button>
+    </form>
+
+    <!-- Llista de cites -->
+    <h2>Cites guardades</h2>
+    <ul id="llista-cites"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
